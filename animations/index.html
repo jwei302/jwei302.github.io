@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animations - Jeffrey Wei</title>
+  <link rel="stylesheet" href="../style.css?v=20261030-1">
+  <link rel="stylesheet" href="style.css?v=20261030-1">
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="../index.html" class="name">Jeffrey Wei</a>
+      <a href="../photos.html">Travels</a>
+      <a href="../interests.html">Interests</a>
+      <a href="../quotes.html">Quotes</a>
+      <a href="index.html">Animations</a>
+    </nav>
+
+    <h1>Animations</h1>
+
+    <h2>Conway Game of Life</h2>
+    <figure class="anim" id="life">
+      <figcaption class="anim-intro">
+        <p>Oscillators and spaceships emerge from Conway’s simple rules. Click or drag to draw cells.</p>
+      </figcaption>
+      <div class="anim-stage">
+        <canvas class="anim-canvas" role="img" aria-label="Conway's Game of Life: cells on a square grid are born, survive and die each generation"></canvas>
+        <div class="anim-overlay-controls">
+          <button class="anim-btn" type="button" data-play>Play</button>
+          <button class="anim-btn" type="button" data-restart>Restart</button>
+          <button class="anim-btn" type="button" data-clear>Clear</button>
+        </div>
+      </div>
+      <p class="anim-caption"></p>
+      <div class="anim-controls">
+        <span class="anim-seg" role="group" aria-label="Starting pattern"></span>
+      </div>
+      <div class="life-rules">
+        <p class="life-rules-title">Rules of the game:</p>
+        <ol>
+          <li>Each cell has eight neighbors.</li>
+          <li>A live cell survives with two or three live neighbors.</li>
+          <li>A dead cell becomes alive with exactly three live neighbors.</li>
+          <li>All other cells die or stay dead.</li>
+          <li>Every cell updates simultaneously.</li>
+        </ol>
+      </div>
+    </figure>
+
+    <h2>Optical Metasurfaces</h2>
+    <figure class="anim optics-demo" id="metalens">
+      <figcaption class="anim-intro">
+        <p>Based on my written review <a href="../figs/metasurfaces.pdf"><em>Optical Metasurfaces: Principles and Applications</em></a>.</p>
+      </figcaption>
+      <div class="anim-stage">
+        <canvas class="anim-canvas" role="img" aria-label="A zoomable nanofin array redirects light beside a comparison of a convex glass lens and a flat metasurface, all controlled by the same focus slider"></canvas>
+        <div class="optics-grid-interaction" aria-hidden="true"></div>
+        <div class="anim-overlay-controls">
+          <button class="anim-btn" type="button" data-play>Play</button>
+          <button class="anim-btn" type="button" data-restart>Restart</button>
+        </div>
+        <div class="optics-zoom-controls" role="group" aria-label="Magnify the metasurface grid">
+          <button class="anim-btn" type="button" data-grid-zoom="out" aria-label="Zoom out on the nanofin grid" title="Zoom out">−</button>
+          <button class="anim-btn" type="button" data-grid-zoom="in" aria-label="Zoom in on the nanofin grid" title="Zoom in">+</button>
+        </div>
+      </div>
+      <p class="anim-caption">Glass curvature and nanofin orientations change together to bring light to the same focus.</p>
+      <label class="optics-adjust">
+        <span>Focusing strength</span>
+        <span class="optics-range"><span>Weak</span><input type="range" min="0" max="14" step="1" value="8" data-focus-strength aria-label="Focusing strength"><span>Strong</span></span>
+      </label>
+      <p class="optics-source">Drag the grid to rotate · Scroll, pinch, or use +/− to zoom.</p>
+    </figure>
+
+    <h2>Heptapod Semagrams</h2>
+    <figure class="anim" id="semagram">
+      <figcaption class="anim-intro">
+        <p>Inspired by Denis Villeneuve’s <em>Arrival</em> and Ted Chiang’s <em>Story of Your Life</em>.</p>
+        <blockquote class="anim-quote">“Every physical event was an utterance that could be parsed in two entirely different ways, one causal and the other teleological…”</blockquote>
+        <p class="anim-attribution">Ted Chiang, <a href="../quotes.html#story-of-your-life"><em>Story of Your Life</em></a></p>
+      </figcaption>
+      <div class="anim-stage">
+        <canvas class="anim-canvas" role="img" aria-label="Top row transports a full-resolution Gaussian noise field into a complete semagram; bottom row draws clean stroke segments counterclockwise one at a time"></canvas>
+        <div class="anim-overlay-controls">
+          <button class="anim-btn" type="button" data-play>Play</button>
+          <button class="anim-btn" type="button" data-restart>Restart</button>
+          <button class="anim-btn" type="button" data-next>New sample</button>
+        </div>
+      </div>
+      <p class="anim-caption">Whole-image refinement and sequential strokes.</p>
+      <p class="anim-question">In Chiang’s story, humans experience life as a chain of causes and effects, while heptapods perceive an entire history through the constraints it satisfies. What changes when language is generated one token at a time, rather than refined as a whole?</p>
+    </figure>
+
+    <h2>Three Body Problem</h2>
+    <figure class="anim" id="threebody">
+      <figcaption class="anim-intro">
+        <p>Newtonian gravity with adaptive symplectic integration, inspired by Liu Cixin’s <em>The Three-Body Problem</em>.</p>
+      </figcaption>
+      <div class="anim-stage">
+        <canvas class="anim-canvas" role="img" aria-label="Three bodies orbiting under their mutual gravity with fading trails"></canvas>
+        <div class="anim-overlay-controls">
+          <button class="anim-btn" type="button" data-play>Play</button>
+          <button class="anim-btn" type="button" data-restart>Restart</button>
+        </div>
+      </div>
+      <p class="anim-caption"></p>
+      <div class="anim-controls">
+        <span class="anim-seg" role="group" aria-label="Initial conditions"></span>
+      </div>
+    </figure>
+
+  </div>
+  <div class="last-edited">Last edited: October 27, 2026</div>
+  <script src="player.js?v=20261030-1"></script>
+  <script src="optics.js?v=20261028-5"></script>
+  <script src="threebody.js?v=20261027-5"></script>
+  <script src="semagram.js?v=20261027-10"></script>
+  <script src="life.js?v=20261028-2"></script>
+  <script src="../views.js"></script>
+</body>
+</html>

@@ -1,0 +1,284 @@
+/* ---- Animations ---- */
+
+.anim {
+  margin-bottom: 12px;
+}
+
+.anim-intro {
+  margin: -6px 0 16px;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.anim-intro p {
+  margin: 0 0 7px;
+}
+
+.anim-quote {
+  margin: 12px 0 4px;
+  padding: 0;
+  border: 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.anim-intro .anim-attribution {
+  text-align: right;
+  margin-bottom: 12px;
+  color: #777;
+}
+
+.anim-stage {
+  position: relative;
+}
+
+.optics-demo .anim-canvas {
+  aspect-ratio: 36 / 23;
+  background: transparent;
+}
+
+#metalens .anim-stage {
+  background: #0e2325 url("assets/optics/focus-poster.webp?v=20261028-4") center / 100% 100% no-repeat;
+  border-radius: 3px;
+}
+
+.optics-source {
+  margin: 12px 0 0;
+  color: #777;
+  font-size: 12px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.optics-adjust {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 5px 14px;
+  margin: 12px auto 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.optics-range {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.optics-range input {
+  width: 180px;
+  max-width: 45vw;
+  accent-color: #3f7066;
+  cursor: pointer;
+}
+
+.optics-zoom-controls {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  z-index: 2;
+  display: flex;
+  gap: 4px;
+}
+
+.optics-zoom-controls button {
+  min-width: 28px;
+  background: #f8f9f5;
+}
+
+#metalens canvas { touch-action: pan-y; }
+
+.optics-grid-interaction {
+  position: absolute;
+  z-index: 1;
+  touch-action: none;
+  cursor: grab;
+}
+
+.optics-grid-interaction:active { cursor: grabbing; }
+
+@media (max-width: 600px) {
+  .optics-demo .anim-canvas { aspect-ratio: 18 / 19; }
+  #metalens .anim-stage { background-image: url("assets/optics/focus-poster-mobile.webp?v=20261028-4"); }
+}
+
+.anim-canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border: 1px solid #e5e5e5;
+  border-radius: 3px;
+  background: #fff;
+}
+
+.anim-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #666;
+  min-width: 0;
+}
+
+.anim-overlay-controls {
+  position: absolute;
+  z-index: 2;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px;
+  max-width: calc(100% - 20px);
+}
+
+.anim-overlay-controls .anim-btn {
+  flex: 0 0 auto;
+  padding: 2px 7px;
+  background: #f8f9f5;
+  border-color: rgba(20, 30, 30, 0.18);
+  box-shadow: 0 1px 4px rgba(20, 30, 30, 0.08);
+}
+
+.anim-overlay-controls .anim-play-button,
+.anim-overlay-controls .anim-restart-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+}
+
+.anim-play-button svg,
+.anim-restart-button svg {
+  display: block;
+  width: 14px;
+  height: 14px;
+}
+
+.anim-overlay-controls .anim-play-button[aria-pressed="true"] {
+  color: #444;
+  background: #f8f9f5;
+  border-color: rgba(20, 30, 30, 0.18);
+}
+
+.anim-btn:focus-visible {
+  outline: 2px solid #3f7066;
+  outline-offset: 2px;
+}
+
+#threebody .anim-controls,
+#life .anim-controls {
+  justify-content: center;
+}
+
+#threebody .anim-seg,
+#life .anim-seg {
+  justify-content: center;
+  margin-right: 0;
+}
+
+.anim-seg {
+  display: inline-flex;
+  flex-wrap: wrap;
+  max-width: 100%;
+  gap: 4px;
+  margin-right: 8px;
+}
+
+@media (max-width: 600px) {
+  .anim-overlay-controls {
+    top: 6px;
+    right: 6px;
+    gap: 3px;
+  }
+
+  .anim-overlay-controls .anim-btn {
+    padding: 1px 5px;
+    font-size: 11px;
+  }
+}
+
+.anim-btn {
+  font: inherit;
+  color: #444;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  padding: 1px 8px;
+  cursor: pointer;
+}
+
+.anim-btn:hover {
+  border-color: #999;
+  color: #000;
+}
+
+.anim-btn[aria-pressed="true"] {
+  background: #111;
+  border-color: #111;
+  color: #fff;
+}
+
+.anim-caption,
+.anim-note {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.anim-note {
+  color: #999;
+}
+
+.anim-caption {
+  text-align: center;
+}
+
+.anim-question {
+  margin: 14px 0 0;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+#life .anim-canvas {
+  cursor: crosshair;
+}
+
+.life-rules {
+  width: fit-content;
+  max-width: 100%;
+  margin: 18px auto 0;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #666;
+}
+
+.life-rules ol {
+  padding-left: 20px;
+}
+
+.life-rules li + li {
+  margin-top: 3px;
+}
+
+.life-rules li::marker {
+  color: #888;
+}
+
+.life-rules .life-rules-title {
+  margin: 0 0 8px;
+  text-align: center;
+}
+
+#threebody .anim-canvas { background: #102526; }
+#semagram .anim-canvas { background: #eef1e9; }
+#life .anim-canvas { background: #f3f5ef; }
