@@ -16,7 +16,7 @@ body {
 }
 
 .container {
-  max-width: 720px;
+  max-width: 680px;
   margin: 0 auto;
 }
 
@@ -232,7 +232,8 @@ h2 + h3 {
 }
 
 .highlight-image {
-  flex: 0 0 140px;
+  flex: 0 0 175px;
+  height: 175px;
   position: relative;
   min-height: 0;
 }
@@ -307,6 +308,7 @@ h2 + h3 {
   }
 
   .highlight-image {
+    flex-basis: 140px;
     height: 140px;
   }
 }
