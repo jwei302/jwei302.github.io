@@ -74,8 +74,8 @@ a:hover {
 }
 
 .profile-pic-frame {
-  width: 150px;
-  height: 150px;
+  width: 175px;
+  height: 175px;
   border-radius: 8px;
   overflow: hidden;
   flex-shrink: 0;
@@ -309,6 +309,11 @@ h2 + h3 {
 
   .highlight-image {
     flex-basis: 140px;
+    height: 140px;
+  }
+
+  .profile-pic-frame {
+    width: 140px;
     height: 140px;
   }
 }
